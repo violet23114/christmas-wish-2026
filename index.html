@@ -176,7 +176,7 @@
     #hint-pill {
       position: fixed;
       left: 50%;
-      bottom: calc(96px + env(safe-area-inset-bottom));
+      bottom: calc(126px + env(safe-area-inset-bottom));
       transform: translateX(-50%);
       z-index: 14;
       padding: 7px 14px;
@@ -249,9 +249,10 @@
       50% { box-shadow: 0 6px 28px rgba(196, 38, 56, 0.56), 0 0 24px rgba(255, 218, 122, 0.48); }
     }
     .pill-btn.active {
-      border-color: rgba(255, 220, 136, 0.65);
-      background: rgba(255, 210, 110, 0.20);
-      color: var(--gold);
+      border-color: rgba(255, 220, 136, 0.85);
+      background: rgba(14, 24, 50, 0.90);
+      color: #ffe394;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45), 0 0 14px rgba(255, 214, 118, 0.25);
     }
 
     /* Blessing & Wish Modal */
@@ -280,7 +281,7 @@
       max-height: 86vh;
       overflow-y: auto;
       border-radius: 24px;
-      padding: 28px 24px 24px;
+      padding: 42px 24px 24px;
       background: linear-gradient(165deg, rgba(20, 30, 58, 0.94) 0%, rgba(12, 18, 36, 0.96) 100%);
       border: 1px solid rgba(255, 220, 136, 0.42);
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 40px rgba(255, 204, 102, 0.16);
